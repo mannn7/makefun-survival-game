@@ -1,8 +1,8 @@
 # Emberfall Keep — 7 Nights on Cinder Isle
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff7a1a)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Play offline](https://img.shields.io/badge/play-offline%20in%20browser-2e5d2a)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/mannn7/makefun-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/mannn7/makefun-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A complete, original survival game that runs offline in a desktop browser.
 Built for the make.fun bounty
