@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Keep — 7 Nights on Cinder Isle</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a0d1c;
+    height: 100%;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: radial-gradient(ellipse at center, #1c2a52 0%, #0a0d1c 75%);
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: min(720px, 100vh);
+    aspect-ratio: 16 / 9;
+    image-rendering: auto;
+    box-shadow: 0 0 60px rgba(255, 122, 26, 0.25), 0 0 0 3px #6b4423;
+    cursor: crosshair;
+    background: #0a1030;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/world.js"></script>
+<script src="src/daynight.js"></script>
+<script src="src/player.js"></script>
+<script src="src/enemies.js"></script>
+<script src="src/craft.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
